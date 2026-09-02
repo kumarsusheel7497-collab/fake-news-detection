@@ -10,7 +10,7 @@ A full-stack deep learning application that classifies news articles as **REAL**
 
 ## 🎯 Demo
 
-![Demo Screenshot](screenshots/demo.png)
+https://l0jndk-f13glrgj7-arcadawebapps6.vercel.app
 
 ## ✨ Features
 
